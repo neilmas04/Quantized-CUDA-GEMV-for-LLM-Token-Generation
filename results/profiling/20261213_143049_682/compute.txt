@@ -1,0 +1,6 @@
+﻿==PROF== Connected to process 18084 (C:\Users\PowerX\Projects\Quantized-CUDA-GEMV\build\release\qgemv.exe)
+==ERROR== ERR_NVGPUCTRPERM - The user does not have permission to access NVIDIA GPU Performance Counters on the target device 0. For instructions on enabling permissions and to get more information see https://developer.nvidia.com/ERR_NVGPUCTRPERM
+==PROF== Disconnected from process 18084
+Basic 4096x4096 max implementation error 0.00018247 PASS
+Optimized 4096x4096 max implementation error 1.15501e-05 PASS
+INT8 4096x4096 max implementation error 9.94243e-06 PASS

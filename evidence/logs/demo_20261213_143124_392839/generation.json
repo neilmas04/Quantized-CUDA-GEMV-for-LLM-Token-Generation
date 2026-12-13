@@ -1,0 +1,30 @@
+{
+  "model": "HuggingFaceTB/SmolLM2-135M",
+  "device": "NVIDIA RTX 4500 Ada Generation",
+  "mode": "int8",
+  "prompt": "Once upon a time, in a small village",
+  "token_ids": [
+    281,
+    260,
+    1798,
+    28,
+    4161,
+    253,
+    1942,
+    29,
+    20461,
+    13497,
+    3365,
+    4994
+  ],
+  "text": " in the country, lived a kind-hearted farmer named Mr",
+  "layers": 1,
+  "load_s": 0.48524709999946936,
+  "setup_s": 0.19385000000056607,
+  "generated": 12,
+  "decode_steps": 11,
+  "kernel_calls": 11,
+  "ttft_ms": 256.0363000002326,
+  "decode_ms_per_token": 37.74028181818391,
+  "decode_tokens_s": 26.496887458804906
+}

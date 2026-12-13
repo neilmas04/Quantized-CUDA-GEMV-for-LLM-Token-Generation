@@ -1,0 +1,8 @@
+# Verified 2026-12-13
+Windows x64 10.0.26300. NVIDIA RTX 4500 Ada Generation WDDM 610.47. nvidia-smi reports 24570 MiB, CUDA properties report 24569 MiB. SM 8.9, 60 SMs, warp 32, 1024 threads/block and 49152 bytes shared/block.
+CUDA Toolkit C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v13.4, NVCC 13.4.92, headers 13040. The linked dynamic runtime and driver API queries both returned 13.3. Native sm_89 vector execution passed. This only establishes compatibility for tested paths.
+Visual Studio Build Tools 18.10.2 in C:\Program Files (x86)\Microsoft Visual Studio\18\BuildTools, MSVC 19.51.36260 x64, toolset 14.51.36231. CMake 4.4.4, Ninja 1.13.2, OpenMP 2.0. Git 2.56.1.windows.1, VS Code 1.148.0. Sandbox python lookup failed. User context py -3.11 --version returned Python 3.11.9.
+Phase 6 detected Intel Core i9-14900KF, Nsight Compute 2026.3.1 and Nsight Systems 2026.3.2 (target-windows-x64/nsys.exe outside PATH). Compute Sanitizer is on PATH. Nsight Systems tracing works. Nsight Compute denied counter access with ERR_NVGPUCTRPERM.
+Phase 7 local .venv created via py -3.11 -m venv --system-site-packages .venv. Python 3.11.9, PyTorch 2.14.1+cu126, Transformers 5.27.0 and installed dependencies reused. Native sm_89 DLL built with NVCC 13.4 and successfully invoked with PyTorch CUDA 12.6 tensors on default and nondefault streams. Requires CUDA_PATH and build/release/qgemv_native.dll.
+SmolLM2-135M revision 93efa2f097d58c2a74874c7e644dbc9b0cee75a2. See docs/model_revision.json and evidence/logs/phase7_download.txt. Checkpoint SHA256 80521b40281d6ce74e35c9282c22539e75aa0ac8578892b2a59955ef78d55da1. All six local files matched upstream size and Git blob or LFS SHA256 digest.
+

@@ -1,0 +1,14 @@
+========= COMPUTE-SANITIZER
+Basic CUDA FP32 | 1 thread/row | 256 threads/block
+3x3  blocks=1  max |GPU-FP64|=0  PASS
+CPU [14 32 50]   GPU [14 32 50]
+1x1  blocks=1  max |GPU-FP64|=0  PASS
+2x3  blocks=1  max |GPU-FP64|=0  PASS
+2x2  blocks=1  max |GPU-FP64|=0  PASS
+3x1  blocks=1  max |GPU-FP64|=0  PASS
+127x129  blocks=1  max |GPU-FP64|=2.95419e-06  PASS
+256x256  blocks=1  max |GPU-FP64|=5.80952e-06  PASS
+513x1025  blocks=3  max |GPU-FP64|=4.29756e-05  PASS
+1025x4097  blocks=5  max |GPU-FP64|=0.000191307  PASS
+========= LEAK SUMMARY: 0 bytes leaked in 0 allocations
+========= ERROR SUMMARY: 0 errors

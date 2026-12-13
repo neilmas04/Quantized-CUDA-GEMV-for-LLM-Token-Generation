@@ -1,0 +1,18 @@
+HuggingFaceTB/SmolLM2-135M | NVIDIA RTX 4500 Ada Generation | batch 1, greedy
+Run llm_perf_20261213_142057_741106 | 10 measured runs/mode, 4 warmups/mode
+Prompt: Once upon a time, in a small village
+20 tokens/run = 1 prefill + 19 cached steps | medians except peak
+Metric                                  Baseline          INT8
+Quantized output layers                        0             1
+Native CUDA calls/run                          0            19
+First token (ms)                          38.468        39.192
+Decode (ms/token)                         36.986        37.381
+Decode (tokens/s)                         27.039        26.752
+Tied FP32 weight (MiB)                   108.000       108.000
+Added INT8 codes (MiB)                     0.000        27.000
+Added scales (MiB)                         0.000         0.188
+Unique model storage (MiB)               513.134       540.322
+Peak PyTorch allocated (MiB)             530.627       558.814
+FP32 embedding retained | added model storage: 27.188 MiB
+Distinct token sequences across measured runs: 1
+Equal lengths and custom kernel counts: PASS

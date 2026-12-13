@@ -1,0 +1,9 @@
+HuggingFaceTB/SmolLM2-135M | int8 | greedy | NVIDIA RTX 4500 Ada Generation
+Prompt: Once upon a time, in a small village
+Continuation:  in the country, lived a kind-hearted farmer named Mr
+Generated tokens: 12 | FP32 prefill: 1 | Cached decode steps: 11
+INT8 output layers: 1 | Custom CUDA GEMV launches: 11
+Load: 0.485 s | Layer setup: 0.194 s
+Time to first token: 256.036 ms
+Decode: 37.740 ms/token | 26.50 tokens/s
+Prefill and native launch counts verified: PASS

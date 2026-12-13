@@ -1,0 +1,3 @@
+﻿Basic 4096x4096 max implementation error 0.00018247 PASS
+Optimized 4096x4096 max implementation error 1.15501e-05 PASS
+INT8 4096x4096 max implementation error 9.94243e-06 PASS

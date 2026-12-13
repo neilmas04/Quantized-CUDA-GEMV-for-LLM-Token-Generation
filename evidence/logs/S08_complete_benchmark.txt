@@ -1,0 +1,35 @@
+﻿QGEMV | CUDA device 0
+GPU                   NVIDIA RTX 4500 Ada Generation
+Compute capability    8.9
+Global memory         24569 MiB
+Multiprocessors       60
+Warp size             32
+Max threads/block     1024
+Shared memory/block   49152 bytes
+CUDA runtime          13.3
+CUDA driver API       13.3
+Device initialization and synchronization: PASS
+256x256 verified
+512x512 verified
+1024x1024 verified
+2048x2048 verified
+4096x4096 verified
+8192x8192 verified
+127x129 verified
+513x1025 verified
+1025x4097 verified
+1536x576 verified
+576x1536 verified
+QGEMV | 20261213_135238_459 | NVIDIA RTX 4500 Ada Generation
+11 shapes | 121 configurations | 7821 timed samples | PASS
+4096 x 4096 | median ms | CPU wall clock and CUDA event kernel times
+Method       Threads  CPU/kernel  With copies    MiB   Max impl err    Check
+Sequential FP32    1    12.00060            -  64.000      1.901e-04     PASS
+OpenMP FP32       16     1.19650            -  64.000      1.901e-04     PASS
+Basic FP32       256     0.45040      9.06350  64.000      1.825e-04     PASS
+Optimized FP32   128     0.17178      9.01650  64.000      1.155e-05     PASS
+Fused INT8       128     0.03069      1.05320  16.016      9.942e-06     PASS
+With copies = weights + input upload, kernel, output download (wall clock).
+MiB = logical weights incl. scales. INT8 kernel checked vs rebuilt weights.
+INT8 vs optimized FP32 resident: 5.60x | INT8 vs original relative L2: 0.391%
+Validated results: C:\Users\PowerX\Projects\Quantized-CUDA-GEMV/results/processed/20261213_135238_459

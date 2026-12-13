@@ -1,0 +1,3 @@
+========= COMPUTE-SANITIZER
+Optimized FP32 | 52 shape/block checks vs FP64: PASS
+========= RACECHECK SUMMARY: 0 hazards displayed (0 errors, 0 warnings)

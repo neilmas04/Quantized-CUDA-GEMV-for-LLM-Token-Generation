@@ -1,0 +1,17 @@
+﻿Collecting data...
+Generating 'C:\Users\PowerX\AppData\Local\Temp\nsys-Admin\nsys-report-2cc2.qdstrm'
+
+[1/1] [0%                          ] trace.nsys-rep
+[1/1] [0%                          ] trace.nsys-rep
+[1/1] [1%                          ] trace.nsys-rep
+[1/1] [2%                          ] trace.nsys-rep
+[1/1] [5%                          ] trace.nsys-rep
+[1/1] [==19%                       ] trace.nsys-rep
+[1/1] [==20%                       ] trace.nsys-rep
+[1/1] [====================85%     ] trace.nsys-rep
+[1/1] [=======================96%  ] trace.nsys-rep
+[1/1] [========================98% ] trace.nsys-rep
+[1/1] [========================100%] trace.nsys-rep
+[1/1] [========================100%] trace.nsys-rep
+Generated:
+	C:\Users\PowerX\Projects\Quantized-CUDA-GEMV/results/profiling/20261213_143049_682/trace.nsys-rep

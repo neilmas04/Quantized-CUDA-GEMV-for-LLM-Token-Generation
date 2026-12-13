@@ -1,0 +1,10 @@
+C:\Users\PowerX\Projects\Quantized-CUDA-GEMV/build/release/qgemv.exe --profile
+verify exit 0
+C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v13.4\bin\cuobjdump.exe --dump-resource-usage C:\Users\PowerX\Projects\Quantized-CUDA-GEMV/build/release/qgemv.exe
+resources exit 0
+C:\Program Files\NVIDIA Corporation\Nsight Compute 2026.3.1\ncu.bat --launch-skip 60 --launch-count 3 --section SpeedOfLight --section LaunchStats --section Occupancy --section MemoryWorkloadAnalysis --export C:\Users\PowerX\Projects\Quantized-CUDA-GEMV/results/profiling/20261213_135538_410/counters --page details C:\Users\PowerX\Projects\Quantized-CUDA-GEMV/build/release/qgemv.exe --profile
+compute exit 1
+C:\Program Files\NVIDIA Corporation\Nsight Systems 2026.3.2\target-windows-x64\nsys.exe profile --trace=cuda --sample=none --cpuctxsw=none --output C:\Users\PowerX\Projects\Quantized-CUDA-GEMV/results/profiling/20261213_135538_410/trace C:\Users\PowerX\Projects\Quantized-CUDA-GEMV/build/release/qgemv.exe --profile
+systems exit 0
+C:\Program Files\NVIDIA Corporation\Nsight Systems 2026.3.2\target-windows-x64\nsys.exe stats --report cuda_gpu_kern_gb_sum:base,cuda_gpu_mem_time_sum,cuda_gpu_mem_size_sum --format csv C:\Users\PowerX\Projects\Quantized-CUDA-GEMV/results/profiling/20261213_135538_410/trace.nsys-rep
+stats exit 0

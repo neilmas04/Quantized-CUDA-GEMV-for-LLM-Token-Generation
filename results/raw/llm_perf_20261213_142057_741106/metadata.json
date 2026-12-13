@@ -1,0 +1,23 @@
+{
+  "run_id": "llm_perf_20261213_142057_741106",
+  "timestamp": "2026-12-13T14:20:57.741106+05:30",
+  "model": "HuggingFaceTB/SmolLM2-135M",
+  "revision": "93efa2f097d58c2a74874c7e644dbc9b0cee75a2",
+  "gpu": "NVIDIA RTX 4500 Ada Generation",
+  "torch": "2.14.1+cu126",
+  "transformers": "5.27.0",
+  "prompt": "Once upon a time, in a small village",
+  "limit": 20,
+  "input_ids": [
+    6403,
+    1980,
+    253,
+    655,
+    28,
+    281,
+    253,
+    1165,
+    6560
+  ],
+  "load_s": 0.5136318999993819
+}

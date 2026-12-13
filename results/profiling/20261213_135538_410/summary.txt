@@ -1,0 +1,9 @@
+NVIDIA Nsight Systems | QGEMV 4096 x 4096 | CUDA trace
+Run 20261213_135538_410 | 63 launches including warmups
+Kernel          Calls  Blocks  Threads  Reg/thread  Shared B/block  Median us
+gemv_basic         21      16      256          38               0    424.210
+gemv_optimized     21    4096      128          16             512    169.242
+gemv_int8          21    4096      128          18             512     30.175
+Shared = dynamic shared memory. All outputs passed preflight.
+Trace medians include warmups. Use S08 for benchmark comparisons.
+Nsight Compute: ERR_NVGPUCTRPERM | hardware counters unavailable

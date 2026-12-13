@@ -1,0 +1,11 @@
+QGEMV | CUDA device 0
+GPU                   NVIDIA RTX 4500 Ada Generation
+Compute capability    8.9
+Global memory         24569 MiB
+Multiprocessors       60
+Warp size             32
+Max threads/block     1024
+Shared memory/block   49152 bytes
+CUDA runtime          13.3
+CUDA driver API       13.3
+Device initialization and synchronization: PASS

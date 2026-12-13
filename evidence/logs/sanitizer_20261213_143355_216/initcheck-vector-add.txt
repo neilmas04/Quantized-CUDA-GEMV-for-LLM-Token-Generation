@@ -1,0 +1,6 @@
+========= COMPUTE-SANITIZER
+QGEMV | CUDA vector addition | 256 threads/block
+N=8  blocks=1  exact matches=8  PASS
+N=1048576  blocks=4096  exact matches=1048576  PASS
+N=1000003  blocks=3907  exact matches=1000003  PASS
+========= ERROR SUMMARY: 0 errors

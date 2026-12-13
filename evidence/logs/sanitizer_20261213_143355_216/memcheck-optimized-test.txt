@@ -1,0 +1,4 @@
+========= COMPUTE-SANITIZER
+Optimized FP32 | 52 shape/block checks vs FP64: PASS
+========= LEAK SUMMARY: 0 bytes leaked in 0 allocations
+========= ERROR SUMMARY: 0 errors

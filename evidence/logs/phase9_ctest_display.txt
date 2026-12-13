@@ -1,0 +1,19 @@
+Test project C:/Users/PowerX/Projects/Quantized-CUDA-GEMV/build
+ 1/14 Test  #1: device-info ......................   Passed    0.89 sec
+ 2/14 Test  #2: vector-add .......................   Passed    0.13 sec
+ 3/14 Test  #3: openmp ...........................   Passed    0.01 sec
+ 4/14 Test  #4: cpu-test .........................   Passed    0.01 sec
+ 5/14 Test  #5: omp-test .........................   Passed    0.01 sec
+ 6/14 Test  #6: basic-test .......................   Passed    0.14 sec
+ 7/14 Test  #7: optimized-test ...................   Passed    0.14 sec
+ 8/14 Test  #8: quantization-test ................   Passed    0.02 sec
+ 9/14 Test  #9: int8-test ........................   Passed    0.17 sec
+10/14 Test #10: profile ..........................   Passed    0.39 sec
+11/14 Test #11: native-binding ...................   Passed    3.55 sec
+12/14 Test #12: quantized-linear .................   Passed    3.53 sec
+13/14 Test #13: llm-baseline .....................   Passed    7.79 sec
+14/14 Test #14: llm-int8 .........................   Passed    7.97 sec
+
+100% tests passed out of 14
+
+Total Test time (real) =  24.77 sec

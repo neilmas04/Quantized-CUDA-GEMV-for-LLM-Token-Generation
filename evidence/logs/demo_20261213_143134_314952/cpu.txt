@@ -1,0 +1,2 @@
+3x3 W=[1..9], x=[1 2 3] -> y=[14 32 50]  PASS
+7 valid cases and 6 invalid inputs  PASS

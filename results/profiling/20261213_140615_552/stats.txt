@@ -1,0 +1,19 @@
+﻿Generating SQLite file C:\Users\PowerX\Projects\Quantized-CUDA-GEMV/results/profiling/20261213_140615_552/trace.sqlite from C:\Users\PowerX\Projects\Quantized-CUDA-GEMV/results/profiling/20261213_140615_552/trace.nsys-rep
+Processing [C:\Users\PowerX\Projects\Quantized-CUDA-GEMV/results/profiling/20261213_140615_552/trace.sqlite] with [C:\Program Files\NVIDIA Corporation\Nsight Systems 2026.3.2\target-windows-x64\reports\cuda_gpu_kern_gb_sum.py](base)... 
+Time (%),Total Time (ns),Instances,Avg (ns),Med (ns),Min (ns),Max (ns),StdDev (ns),GridXYZ,BlockXYZ,Name
+68.2,8910931,21,424330.0,424178.0,423122,427186,772.2,  16    1    1, 256    1    1,gemv_basic
+26.5,3456780,21,164608.6,169242.0,111229,169690,15110.6,4096    1    1, 128    1    1,gemv_optimized
+5.3,696681,21,33175.3,30047.0,29951,63070,9880.5,4096    1    1, 128    1    1,gemv_int8
+
+Processing [C:\Users\PowerX\Projects\Quantized-CUDA-GEMV/results/profiling/20261213_140615_552/trace.sqlite] with [C:\Program Files\NVIDIA Corporation\Nsight Systems 2026.3.2\target-windows-x64\reports\cuda_gpu_mem_time_sum.py]... 
+Time (%),Total Time (ns),Count,Avg (ns),Med (ns),Min (ns),Max (ns),StdDev (ns),Operation
+99.8,5073301,4,1268325.3,499487.5,1280,4073046,1927887.6,[CUDA memcpy Host-to-Device]
+0.1,4864,3,1621.3,1760.0,1280,1824,297.3,[CUDA memcpy Device-to-Host]
+0.1,3328,3,1109.3,1152.0,992,1184,102.9,[CUDA memset]
+
+Processing [C:\Users\PowerX\Projects\Quantized-CUDA-GEMV/results/profiling/20261213_140615_552/trace.sqlite] with [C:\Program Files\NVIDIA Corporation\Nsight Systems 2026.3.2\target-windows-x64\reports\cuda_gpu_mem_size_sum.py]... 
+Total (MB),Count,Avg (MB),Med (MB),Min (MB),Max (MB),StdDev (MB),Operation
+83.919,4,20.980,8.397,0.016,67.109,31.752,[CUDA memcpy Host-to-Device]
+0.049,3,0.016,0.016,0.016,0.016,0.000,[CUDA memcpy Device-to-Host]
+0.049,3,0.016,0.016,0.016,0.016,0.000,[CUDA memset]
+
